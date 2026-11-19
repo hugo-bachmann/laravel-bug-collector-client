@@ -43,6 +43,8 @@ return [
         'Livewire\Exceptions\MethodNotFoundException',
         'Livewire\Exceptions\PublicPropertyNotFoundException',
         'Livewire\Features\SupportLockedProperties\CannotUpdateLockedPropertyException',
+        // Bots qui envoient un upload à un composant sans WithFileUploads.
+        'Livewire\Features\SupportFileUploads\MissingFileUploadsTraitException',
     ],
 
     // Nombre maximum de payloads bufferisés par cycle, garde-fou anti N+1.

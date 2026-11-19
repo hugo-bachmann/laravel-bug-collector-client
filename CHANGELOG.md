@@ -4,6 +4,12 @@ Toutes les modifications notables de ce package sont documentées dans ce fichie
 Le format suit [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/) et le
 projet respecte le [versioning sémantique](https://semver.org/lang/fr/).
 
+## [1.4.1] - 2026-11-19
+
+### Modifié
+- `MissingFileUploadsTraitException` (Livewire) ajoutée aux exceptions ignorées :
+  bots qui envoient un upload à un composant sans `WithFileUploads`.
+
 ## [1.4.0] - 2026-11-10
 
 **Mise à jour : déployer d'abord la version du serveur Bug Collector qui accepte `class` et `previous`, puis ce client.**
